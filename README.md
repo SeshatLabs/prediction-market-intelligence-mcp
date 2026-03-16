@@ -4,6 +4,8 @@
 > Polymarket + Kalshi data — wallets, markets, prices, orderbooks, social signals.
 > One MCP connection. 13 agents. No infrastructure required.
 
+[![prediction-market-intelligence-mcp MCP server](https://glama.ai/mcp/servers/SeshatLabs/prediction-market-intelligence-mcp/badges/card.svg)](https://glama.ai/mcp/servers/SeshatLabs/prediction-market-intelligence-mcp)
+
 ## Quick Connect
 
 Add to your `claude_desktop_config.json`:
